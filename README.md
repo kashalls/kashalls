@@ -24,26 +24,26 @@ I'm an active member of [Home Operations](https://discord.gg/home-operations). A
 
 ![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-230%20hrs%2041%20mins-blue?style=flat)
 
-![Lines of code](https://img.shields.io/badge/From%20Hello%20World%20I%27ve%20Written-21.60%20million%20lines%20of%20code-blue?style=flat)
+![Lines of code](https://img.shields.io/badge/From%20Hello%20World%20I%27ve%20Written-21.61%20million%20lines%20of%20code-blue?style=flat)
 
 **I'm a Night 🦉** 
 
 ```text
-🌞 Morning                6696 commits        ██░░░░░░░░░░░░░░░░░░░░░░░   09.56 % 
-🌆 Daytime                27627 commits       ██████████░░░░░░░░░░░░░░░   39.45 % 
-🌃 Evening                28648 commits       ██████████░░░░░░░░░░░░░░░   40.91 % 
-🌙 Night                  7062 commits        ███░░░░░░░░░░░░░░░░░░░░░░   10.08 % 
+🌞 Morning                6712 commits        ██░░░░░░░░░░░░░░░░░░░░░░░   09.57 % 
+🌆 Daytime                27683 commits       ██████████░░░░░░░░░░░░░░░   39.46 % 
+🌃 Evening                28698 commits       ██████████░░░░░░░░░░░░░░░   40.91 % 
+🌙 Night                  7063 commits        ███░░░░░░░░░░░░░░░░░░░░░░   10.07 % 
 ```
 📅 **I'm Most Productive on Friday** 
 
 ```text
-Monday                   11685 commits       ████░░░░░░░░░░░░░░░░░░░░░   16.68 % 
-Tuesday                  6094 commits        ██░░░░░░░░░░░░░░░░░░░░░░░   08.70 % 
-Wednesday                8121 commits        ███░░░░░░░░░░░░░░░░░░░░░░   11.60 % 
-Thursday                 9102 commits        ███░░░░░░░░░░░░░░░░░░░░░░   13.00 % 
-Friday                   12610 commits       █████░░░░░░░░░░░░░░░░░░░░   18.01 % 
-Saturday                 10096 commits       ████░░░░░░░░░░░░░░░░░░░░░   14.42 % 
-Sunday                   12325 commits       ████░░░░░░░░░░░░░░░░░░░░░   17.60 % 
+Monday                   11701 commits       ████░░░░░░░░░░░░░░░░░░░░░   16.68 % 
+Tuesday                  6100 commits        ██░░░░░░░░░░░░░░░░░░░░░░░   08.69 % 
+Wednesday                8132 commits        ███░░░░░░░░░░░░░░░░░░░░░░   11.59 % 
+Thursday                 9110 commits        ███░░░░░░░░░░░░░░░░░░░░░░   12.99 % 
+Friday                   12643 commits       █████░░░░░░░░░░░░░░░░░░░░   18.02 % 
+Saturday                 10125 commits       ████░░░░░░░░░░░░░░░░░░░░░   14.43 % 
+Sunday                   12345 commits       ████░░░░░░░░░░░░░░░░░░░░░   17.60 % 
 ```
 
 
@@ -53,41 +53,41 @@ Sunday                   12325 commits       ████░░░░░░░�
 🕑︎ Time Zone: America/Los_Angeles
 
 💬 Programming Languages: 
-Vue                      4 hrs 42 mins       █████░░░░░░░░░░░░░░░░░░░░   19.06 % 
-Markdown                 4 hrs 37 mins       █████░░░░░░░░░░░░░░░░░░░░   18.71 % 
-Other                    4 hrs 36 mins       █████░░░░░░░░░░░░░░░░░░░░   18.65 % 
-YAML                     2 hrs 52 mins       ███░░░░░░░░░░░░░░░░░░░░░░   11.63 % 
-TypeScript               2 hrs 18 mins       ██░░░░░░░░░░░░░░░░░░░░░░░   09.33 % 
+Other                    4 hrs 14 mins       ██████░░░░░░░░░░░░░░░░░░░   22.91 % 
+Markdown                 3 hrs 45 mins       █████░░░░░░░░░░░░░░░░░░░░   20.23 % 
+YAML                     2 hrs 40 mins       ████░░░░░░░░░░░░░░░░░░░░░   14.43 % 
+Vue                      2 hrs 1 min         ███░░░░░░░░░░░░░░░░░░░░░░   10.94 % 
+TypeScript               1 hr 52 mins        ███░░░░░░░░░░░░░░░░░░░░░░   10.14 % 
 
 🐱‍💻 Projects: 
-kashall.dev              9 hrs 11 mins       █████████░░░░░░░░░░░░░░░░   37.16 % 
-infrastructure           5 hrs 2 mins        █████░░░░░░░░░░░░░░░░░░░░   20.38 % 
-openterface-viewer       2 hrs 47 mins       ███░░░░░░░░░░░░░░░░░░░░░░   11.31 % 
-chezmoi                  1 hr 56 mins        ██░░░░░░░░░░░░░░░░░░░░░░░   07.85 % 
-tmp                      1 hr 16 mins        █░░░░░░░░░░░░░░░░░░░░░░░░   05.14 % 
+infrastructure           4 hrs 52 mins       ███████░░░░░░░░░░░░░░░░░░   26.30 % 
+kashall.dev              3 hrs 7 mins        ████░░░░░░░░░░░░░░░░░░░░░   16.86 % 
+openterface-viewer       2 hrs 58 mins       ████░░░░░░░░░░░░░░░░░░░░░   16.03 % 
+chezmoi                  1 hr 56 mins        ███░░░░░░░░░░░░░░░░░░░░░░   10.47 % 
+tmp                      1 hr 15 mins        ██░░░░░░░░░░░░░░░░░░░░░░░   06.75 % 
 ```
 
 🤖 **AI Coding This Week** 
 
 ```text
-⏱ AI Coding Time: 23 hrs 39 mins (95.59%)
+⏱ AI Coding Time: 17 hrs 37 mins (95.01%)
 
-✍️ 11,818 lines written by AI, 56 lines written by hand (99.53% AI-written)
+✍️ 8,743 lines written by AI, 55 lines written by hand (99.37% AI-written)
 
-🔤 5,232,484 Input Tokens, 1,497,817 Output Tokens
+🔤 4,285,853 Input Tokens, 1,059,795 Output Tokens
 
-💵 $133.03 Estimated AI Cost This Week
+💵 $88.23 Estimated AI Cost This Week
 
-🧠 44 AI Sessions, 369 AI Prompts
+🧠 37 AI Sessions, 285 AI Prompts
 
-Opus                     12,925 lines        █████████████████████████   100.00 % 
+Opus                     9,639 lines         █████████████████████████   100.00 % 
 Haiku                    0 lines             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 % 
 
 🔎 AI Coding Insights:
-🤖 AI-Driven — 99.53% of written lines came from AI
-📝 Concise Prompter — average 286 characters per prompt
+🤖 AI-Driven — 99.37% of written lines came from AI
+📝 Concise Prompter — average 313 characters per prompt
 🔁 Iterative Prompter — average 8 prompts per session
-🚀 High AI Trust — 1.36% of changed lines were hand-edited
+🚀 High AI Trust — 1.35% of changed lines were hand-edited
 ```
 
 **I Mostly Code in JavaScript** 
