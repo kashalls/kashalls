@@ -20,30 +20,30 @@ I'm an active member of [Home Operations](https://discord.gg/home-operations). A
 
 ----------------------------------------------------------------
 <!--START_SECTION:waka-->
-![Code Time](http://img.shields.io/badge/Code%20Time-2%2C726%20hrs%206%20mins-blue?style=flat)
+![Code Time](http://img.shields.io/badge/Code%20Time-2%2C727%20hrs%2035%20mins-blue?style=flat)
 
-![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-268%20hrs%2042%20mins-blue?style=flat)
+![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-288%20hrs%2016%20mins-blue?style=flat)
 
-![Lines of code](https://img.shields.io/badge/From%20Hello%20World%20I%27ve%20Written-26.16%20million%20lines%20of%20code-blue?style=flat)
+![Lines of code](https://img.shields.io/badge/From%20Hello%20World%20I%27ve%20Written-26.53%20million%20lines%20of%20code-blue?style=flat)
 
 **I'm an Early 🐤** 
 
 ```text
-🌞 Morning                18559 commits       ███░░░░░░░░░░░░░░░░░░░░░░   11.57 % 
-🌆 Daytime                62169 commits       ██████████░░░░░░░░░░░░░░░   38.77 % 
-🌃 Evening                63262 commits       ██████████░░░░░░░░░░░░░░░   39.45 % 
-🌙 Night                  16368 commits       ███░░░░░░░░░░░░░░░░░░░░░░   10.21 % 
+🌞 Morning                19557 commits       ███░░░░░░░░░░░░░░░░░░░░░░   11.65 % 
+🌆 Daytime                65060 commits       ██████████░░░░░░░░░░░░░░░   38.75 % 
+🌃 Evening                66155 commits       ██████████░░░░░░░░░░░░░░░   39.40 % 
+🌙 Night                  17143 commits       ███░░░░░░░░░░░░░░░░░░░░░░   10.21 % 
 ```
 📅 **I'm Most Productive on Sunday** 
 
 ```text
-Monday                   24423 commits       ████░░░░░░░░░░░░░░░░░░░░░   15.23 % 
-Tuesday                  16097 commits       ███░░░░░░░░░░░░░░░░░░░░░░   10.04 % 
-Wednesday                22304 commits       ███░░░░░░░░░░░░░░░░░░░░░░   13.91 % 
-Thursday                 21998 commits       ███░░░░░░░░░░░░░░░░░░░░░░   13.72 % 
-Friday                   25479 commits       ████░░░░░░░░░░░░░░░░░░░░░   15.89 % 
-Saturday                 24187 commits       ████░░░░░░░░░░░░░░░░░░░░░   15.08 % 
-Sunday                   25870 commits       ████░░░░░░░░░░░░░░░░░░░░░   16.13 % 
+Monday                   25476 commits       ████░░░░░░░░░░░░░░░░░░░░░   15.17 % 
+Tuesday                  16926 commits       ███░░░░░░░░░░░░░░░░░░░░░░   10.08 % 
+Wednesday                23493 commits       ███░░░░░░░░░░░░░░░░░░░░░░   13.99 % 
+Thursday                 23105 commits       ███░░░░░░░░░░░░░░░░░░░░░░   13.76 % 
+Friday                   26561 commits       ████░░░░░░░░░░░░░░░░░░░░░   15.82 % 
+Saturday                 25356 commits       ████░░░░░░░░░░░░░░░░░░░░░   15.10 % 
+Sunday                   26998 commits       ████░░░░░░░░░░░░░░░░░░░░░   16.08 % 
 ```
 
 
@@ -53,40 +53,40 @@ Sunday                   25870 commits       ████░░░░░░░�
 🕑︎ Time Zone: America/Los_Angeles
 
 💬 Programming Languages: 
-Other                    31 hrs 26 mins      ██████████████████░░░░░░░   72.90 % 
-YAML                     4 hrs 46 mins       ███░░░░░░░░░░░░░░░░░░░░░░   11.09 % 
-Markdown                 3 hrs 2 mins        ██░░░░░░░░░░░░░░░░░░░░░░░   07.05 % 
-PowerShell               1 hr 9 mins         █░░░░░░░░░░░░░░░░░░░░░░░░   02.67 % 
-Python                   1 hr 3 mins         █░░░░░░░░░░░░░░░░░░░░░░░░   02.45 % 
+Other                    32 hrs 18 mins      ████████████████░░░░░░░░░   65.22 % 
+Markdown                 6 hrs 16 mins       ███░░░░░░░░░░░░░░░░░░░░░░   12.67 % 
+YAML                     5 hrs 41 mins       ███░░░░░░░░░░░░░░░░░░░░░░   11.50 % 
+Python                   2 hrs 27 mins       █░░░░░░░░░░░░░░░░░░░░░░░░   04.95 % 
+PowerShell               1 hr 9 mins         █░░░░░░░░░░░░░░░░░░░░░░░░   02.32 % 
 
 🐱‍💻 Projects: 
-infrastructure           39 hrs 2 mins       ███████████████████████░░   90.52 % 
-tarn                     2 hrs 29 mins       █░░░░░░░░░░░░░░░░░░░░░░░░   05.78 % 
-scratchpad               24 mins             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.94 % 
-brrpolice                7 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.28 % 
-q                        5 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.20 % 
+infrastructure           44 hrs 46 mins      ███████████████████████░░   90.40 % 
+tarn                     2 hrs 29 mins       █░░░░░░░░░░░░░░░░░░░░░░░░   05.04 % 
+scratchpad               55 mins             ░░░░░░░░░░░░░░░░░░░░░░░░░   01.86 % 
+brrpolice                7 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.25 % 
+q                        5 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.18 % 
 ```
 
 🤖 **AI Coding This Week** 
 
 ```text
-⏱ AI Coding Time: 43 hrs 7 mins (100.0%)
+⏱ AI Coding Time: 49 hrs 32 mins (100.0%)
 
-✍️ 15,815 lines written by AI, 0 lines written by hand (100.0% AI-written)
+✍️ 15,771 lines written by AI, 0 lines written by hand (100.0% AI-written)
 
-🔤 13,807,578 Input Tokens, 4,259,547 Output Tokens
+🔤 17,176,003 Input Tokens, 4,974,226 Output Tokens
 
-💵 $322.24 Estimated AI Cost This Week
+💵 $359.53 Estimated AI Cost This Week
 
-🧠 26 AI Sessions, 329 AI Prompts
+🧠 25 AI Sessions, 356 AI Prompts
 
-Opus                     16,053 lines        █████████████████████████   100.00 % 
+Opus                     15,877 lines        █████████████████████████   100.00 % 
 Haiku                    0 lines             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 % 
 
 🔎 AI Coding Insights:
 🤖 AI-Driven — 100.0% of written lines came from AI
-📝 Concise Prompter — average 289 characters per prompt
-🔁 Iterative Prompter — average 13 prompts per session
+📝 Concise Prompter — average 430 characters per prompt
+🔁 Iterative Prompter — average 14 prompts per session
 🚀 High AI Trust — 0.0% of changed lines were hand-edited
 ```
 
