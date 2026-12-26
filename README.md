@@ -20,30 +20,30 @@ I'm an active member of [Home Operations](https://discord.gg/home-operations). A
 
 ----------------------------------------------------------------
 <!--START_SECTION:waka-->
-![Code Time](http://img.shields.io/badge/Code%20Time-2%2C730%20hrs%208%20mins-blue?style=flat)
+![Code Time](http://img.shields.io/badge/Code%20Time-2%2C736%20hrs%2021%20mins-blue?style=flat)
 
-![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-292%20hrs%2057%20mins-blue?style=flat)
+![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-302%20hrs%2018%20mins-blue?style=flat)
 
-![Lines of code](https://img.shields.io/badge/From%20Hello%20World%20I%27ve%20Written-24.63%20million%20lines%20of%20code-blue?style=flat)
+![Lines of code](https://img.shields.io/badge/From%20Hello%20World%20I%27ve%20Written-23.24%20million%20lines%20of%20code-blue?style=flat)
 
-**I'm an Early 🐤** 
+**I'm a Night 🦉** 
 
 ```text
-🌞 Morning                12858 commits       ███░░░░░░░░░░░░░░░░░░░░░░   10.97 % 
-🌆 Daytime                45842 commits       ██████████░░░░░░░░░░░░░░░   39.10 % 
-🌃 Evening                46736 commits       ██████████░░░░░░░░░░░░░░░   39.86 % 
-🌙 Night                  11811 commits       ███░░░░░░░░░░░░░░░░░░░░░░   10.07 % 
+🌞 Morning                9802 commits        ███░░░░░░░░░░░░░░░░░░░░░░   10.42 % 
+🌆 Daytime                36924 commits       ██████████░░░░░░░░░░░░░░░   39.27 % 
+🌃 Evening                37837 commits       ██████████░░░░░░░░░░░░░░░   40.24 % 
+🌙 Night                  9471 commits        ███░░░░░░░░░░░░░░░░░░░░░░   10.07 % 
 ```
-📅 **I'm Most Productive on Sunday** 
+📅 **I'm Most Productive on Friday** 
 
 ```text
-Monday                   18748 commits       ████░░░░░░░░░░░░░░░░░░░░░   15.99 % 
-Tuesday                  11423 commits       ██░░░░░░░░░░░░░░░░░░░░░░░   09.74 % 
-Wednesday                15392 commits       ███░░░░░░░░░░░░░░░░░░░░░░   13.13 % 
-Thursday                 15664 commits       ███░░░░░░░░░░░░░░░░░░░░░░   13.36 % 
-Friday                   19195 commits       ████░░░░░░░░░░░░░░░░░░░░░   16.37 % 
-Saturday                 17397 commits       ████░░░░░░░░░░░░░░░░░░░░░   14.84 % 
-Sunday                   19428 commits       ████░░░░░░░░░░░░░░░░░░░░░   16.57 % 
+Monday                   15233 commits       ████░░░░░░░░░░░░░░░░░░░░░   16.20 % 
+Tuesday                  8736 commits        ██░░░░░░░░░░░░░░░░░░░░░░░   09.29 % 
+Wednesday                11777 commits       ███░░░░░░░░░░░░░░░░░░░░░░   12.52 % 
+Thursday                 12453 commits       ███░░░░░░░░░░░░░░░░░░░░░░   13.24 % 
+Friday                   16069 commits       ████░░░░░░░░░░░░░░░░░░░░░   17.09 % 
+Saturday                 13814 commits       ████░░░░░░░░░░░░░░░░░░░░░   14.69 % 
+Sunday                   15952 commits       ████░░░░░░░░░░░░░░░░░░░░░   16.96 % 
 ```
 
 
@@ -53,50 +53,50 @@ Sunday                   19428 commits       ████░░░░░░░�
 🕑︎ Time Zone: America/Los_Angeles
 
 💬 Programming Languages: 
-Other                    2 hrs 7 mins        ███████████░░░░░░░░░░░░░░   45.30 % 
-YAML                     1 hr 41 mins        █████████░░░░░░░░░░░░░░░░   35.86 % 
-Markdown                 37 mins             ███░░░░░░░░░░░░░░░░░░░░░░   13.33 % 
-JSON                     15 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   05.51 % 
+YAML                     7 hrs               ██████████████░░░░░░░░░░░   56.36 % 
+Other                    3 hrs 47 mins       ████████░░░░░░░░░░░░░░░░░   30.43 % 
+Markdown                 1 hr 23 mins        ███░░░░░░░░░░░░░░░░░░░░░░   11.13 % 
+JSON                     15 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   02.08 % 
 
 🐱‍💻 Projects: 
-infrastructure           3 hrs 9 mins        █████████████████░░░░░░░░   67.33 % 
-scratchpad               1 hr 27 mins        ████████░░░░░░░░░░░░░░░░░   30.91 % 
-victoria-metrics-k8s-stac2 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.84 % 
-kube-prometheus-stack    0 secs              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.18 % 
-eso                      0 secs              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.14 % 
+infrastructure           9 hrs 31 mins       ███████████████████░░░░░░   76.52 % 
+scratchpad               1 hr 23 mins        ███░░░░░░░░░░░░░░░░░░░░░░   11.13 % 
+kashall                  1 hr 20 mins        ███░░░░░░░░░░░░░░░░░░░░░░   10.72 % 
+src                      2 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.37 % 
+victoria-metrics-k8s-stac2 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.32 % 
 ```
 
 🤖 **AI Coding This Week** 
 
 ```text
-⏱ AI Coding Time: 4 hrs 41 mins (100.0%)
+⏱ AI Coding Time: 12 hrs 26 mins (99.99%)
 
-✍️ 502 lines written by AI, 0 lines written by hand (100.0% AI-written)
+✍️ 1,262 lines written by AI, 0 lines written by hand (100.0% AI-written)
 
-🔤 1,217,017 Input Tokens, 246,410 Output Tokens
+🔤 2,645,775 Input Tokens, 570,178 Output Tokens
 
-💵 $20.96 Estimated AI Cost This Week
+💵 $42.67 Estimated AI Cost This Week
 
-🧠 6 AI Sessions, 37 AI Prompts
+🧠 12 AI Sessions, 146 AI Prompts
 
-Opus                     503 lines           █████████████████████████   100.00 % 
+Opus                     1,277 lines         █████████████████████████   100.00 % 
 Haiku                    0 lines             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 % 
 
 🔎 AI Coding Insights:
 🤖 AI-Driven — 100.0% of written lines came from AI
-📝 Concise Prompter — average 66 characters per prompt
-🔁 Iterative Prompter — average 6 prompts per session
+📝 Concise Prompter — average 149 characters per prompt
+🔁 Iterative Prompter — average 12 prompts per session
 🚀 High AI Trust — 0.0% of changed lines were hand-edited
 ```
 
 **I Mostly Code in JavaScript** 
 
 ```text
-Go                       11 repos            ████░░░░░░░░░░░░░░░░░░░░░   15.71 % 
-TypeScript               9 repos             ███░░░░░░░░░░░░░░░░░░░░░░   12.86 % 
-Rust                     3 repos             █░░░░░░░░░░░░░░░░░░░░░░░░   04.29 % 
-Go Template              1 repo              ░░░░░░░░░░░░░░░░░░░░░░░░░   01.43 % 
-Dockerfile               1 repo              ░░░░░░░░░░░░░░░░░░░░░░░░░   01.43 % 
+Go                       12 repos            ████░░░░░░░░░░░░░░░░░░░░░   16.67 % 
+TypeScript               9 repos             ███░░░░░░░░░░░░░░░░░░░░░░   12.50 % 
+Rust                     3 repos             █░░░░░░░░░░░░░░░░░░░░░░░░   04.17 % 
+Go Template              1 repo              ░░░░░░░░░░░░░░░░░░░░░░░░░   01.39 % 
+Dockerfile               1 repo              ░░░░░░░░░░░░░░░░░░░░░░░░░   01.39 % 
 ```
 
 
